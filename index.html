@@ -133,10 +133,52 @@ dialog .close{float:right;font:700 14px var(--body);border:2px solid var(--blue)
 }
 @media (max-width:760px){
   section{padding:52px 0}
-  .finding{grid-template-columns:1fr}
+  .finding{grid-template-columns:minmax(0,1fr);gap:20px}
   .finding:nth-child(even) .ftext{order:0}
-  .brand span{display:none}nav .wrap{gap:10px}.sec a{padding:0 8px}
   .wrap{padding:0 16px}
+}
+.menu{display:flex;align-items:center;gap:20px;height:100%;min-width:0}
+.burger{display:none;width:44px;height:44px;border:0;background:transparent;cursor:pointer;padding:11px 10px;flex-direction:column;justify-content:space-between}
+.burger span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(10px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-10px) rotate(-45deg)}
+@media (max-width:1100px){
+  nav .wrap{gap:12px;position:relative}
+  .burger{display:flex}
+  .menu{display:none;position:absolute;top:64px;left:0;right:0;height:auto;max-height:calc(100vh - 64px);overflow-y:auto;flex-direction:column;align-items:stretch;gap:0;background:var(--nav);border-bottom:1px solid var(--line);padding:6px 0 10px}
+  .menu.open{display:flex}
+  .sec{flex-direction:column;height:auto;overflow:visible;gap:0}
+  .sec a{line-height:1.2;padding:14px 20px;border-bottom:0;border-left:3px solid transparent}
+  .sec a.on{border-left-color:var(--teal)}
+  .menu .repo{padding:14px 23px}
+}
+@media (prefers-reduced-motion:reduce){.burger span{transition:none}}
+/* small screens */
+img,svg{max-width:100%}
+.finding>*{min-width:0}
+h1,h2,h3,p,li{overflow-wrap:break-word}
+@media (max-width:520px){
+  h2{font-size:24px}
+  .chips{display:grid;grid-template-columns:1fr 1fr}
+  .chip{min-width:0}
+  .g5,.g4{grid-template-columns:1fr}
+  .how{padding:14px 16px}
+  .steps li{padding:12px 14px 12px 52px}
+  .chartbox{padding:10px}
+  dialog{width:96vw;padding:12px}
+}
+.vflow,.vnote{display:none}
+@media (max-width:1000px){
+  .diagram{overflow:visible}
+  .diagram svg{display:none}
+  .vflow{display:block;list-style:none;margin:0;padding:0}
+  .vflow li{border:2px solid var(--blue);border-radius:8px;padding:10px 12px;text-align:center;font-weight:600;font-size:15px;background:var(--b1)}
+  .vflow li:nth-child(n+4):nth-child(-n+6){background:var(--b2)}
+  .vflow li:last-child{border-color:var(--earth);background:var(--b4)}
+  .vflow li+li{margin-top:26px;position:relative}
+  .vflow li+li::before{content:"↓";position:absolute;top:-25px;left:50%;transform:translateX(-50%);color:var(--mute)}
+  .vnote{display:block;font-size:13px;color:var(--mute);margin:12px 0 0}
 }
 </style>
 </head>
@@ -144,11 +186,14 @@ dialog .close{float:right;font:700 14px var(--body);border:2px solid var(--blue)
 <nav aria-label="Main">
   <div class="wrap">
     <a class="brand" href="#top"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 L28 6 V15 C28 22 23 28 16 30 C9 28 4 22 4 15 V6 Z" fill="#1b5fa8"/><path d="M10 16 L14.5 20.5 L22 12" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>ProExp-MCP</span></a>
+    <div class="menu" id="menu">
     <div class="sec">
       <a href="#highlights">Key numbers</a><a href="#how">How it works</a><a href="#stack">Tech stack</a><a href="#example">Use case</a><a href="#findings">Findings</a><a href="#surprises">Surprise</a><a href="#failed">Mistakes</a>
     </div>
     <a class="repo" href="https://github.com/pavithra2870/ProExp-MCP" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
     <button type="button" class="theme" id="theme" aria-label="Switch light or dark theme">Dark</button>
+    <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 <div id="top"></div>
@@ -225,6 +270,8 @@ dialog .close{float:right;font:700 14px var(--body);border:2px solid var(--blue)
         <text x="1000" y="172" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--earth)">The model</text>
         <text x="10" y="226" font-size="12" class="m">Blocked answers (invalid data, too early) stop at the verdict rules and carry no numbers. No tool returns raw rows.</text>
       </svg>
+      <ol class="vflow"><li>Shop events</li><li>DuckDB file</li><li>One row per user (SQL)</li><li>Data checks</li><li>Statistics</li><li>Verdict rules</li><li>MCP server: roles, gates, audit log</li><li>Claude Code explains in words</li></ol>
+      <p class="vnote">Blocked answers carry no numbers. No tool returns raw rows.</p>
     </div>
   </div>
 </section>
@@ -380,13 +427,14 @@ var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- chart helpers ---------- */
 var NS='http://www.w3.org/2000/svg';
+function narrow(){return window.matchMedia('(max-width:520px)').matches;}
 function svg(w,h){var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 '+w+' '+h);s.setAttribute('role','img');return s;}
 function el(parent,name,attrs,text){var e=document.createElementNS(NS,name);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;parent.appendChild(e);return e;}
 function legend(items){var d=document.createElement('div');d.className='legend';items.forEach(function(i){var s=document.createElement('span');s.innerHTML='<i style="background:'+i[1]+'"></i>'+i[0];d.appendChild(s);});return d;}
 
 // stacked or single bars. rows: {label, parts:[{v,cls,t}], right}
 function bars(slot,rows,max,aria,legendItems){
-  var W=480,rowH=44,top=6,h=top+rows.length*rowH+4,s=svg(W,h);s.setAttribute('aria-label',aria);
+  var W=narrow()?320:480,rowH=44,top=6,h=top+rows.length*rowH+4,s=svg(W,h);s.setAttribute('aria-label',aria);
   rows.forEach(function(r,i){
     var y=top+i*rowH;
     el(s,'text',{x:0,y:y+13,'font-size':13},r.label);
@@ -408,7 +456,7 @@ function bars(slot,rows,max,aria,legendItems){
 
 // paired range chart. rows: {label, a:[k,n,lo,hi], b:[...]}
 function ranges(slot,rows,aria){
-  var W=480,rowH=76,top=6,ax0=10,ax1=250,h=top+rows.length*rowH+26,s=svg(W,h);s.setAttribute('aria-label',aria);
+  var W=narrow()?320:480,rowH=76,top=6,ax0=10,ax1=narrow()?130:250,h=top+rows.length*rowH+26,s=svg(W,h);s.setAttribute('aria-label',aria);
   function X(p){return ax0+(ax1-ax0)*p/100;}
   rows.forEach(function(r,i){
     var y=top+i*rowH;
@@ -419,7 +467,7 @@ function ranges(slot,rows,aria){
       var w=el(s,'line',{x1:X(d[2]),x2:X(d[3]),y1:yy,y2:yy,'stroke-width':4,class:cls,'stroke-linecap':'round'});
       el(w,'title',{},q[2]+': '+d[0]+' of '+d[1]+', range '+d[2]+' to '+d[3]+'%');
       el(s,'circle',{cx:X(pct),cy:yy,r:6,class:cls,stroke:'var(--card)','stroke-width':2});
-      el(s,'text',{x:ax1+14,y:yy+4,'font-size':12},q[2]+' '+d[0]+'/'+d[1]+' ('+d[2]+'-'+d[3]+'%)');
+      el(s,'text',{x:ax1+(narrow()?10:14),y:yy+4,'font-size':12},q[2]+' '+d[0]+'/'+d[1]+' ('+d[2]+'-'+d[3]+'%)');
     });
   });
   var ay=top+rows.length*rowH+4;
@@ -494,6 +542,16 @@ document.addEventListener('click',function(e){var b=e.target.closest('.chartbox'
 document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('chartbox')){e.preventDefault();openChart(e.target);}});
 document.getElementById('dclose').addEventListener('click',function(){dlg.close();});
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+
+/* ---------- mobile menu ---------- */
+(function(){
+  var b=document.getElementById('burger'),m=document.getElementById('menu');
+  function set(open){m.classList.toggle('open',open);b.setAttribute('aria-expanded',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');}
+  b.addEventListener('click',function(){set(!m.classList.contains('open'));});
+  m.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open')){set(false);b.focus();}});
+  document.addEventListener('click',function(e){if(!e.target.closest('nav'))set(false);});
+})();
 
 /* ---------- theme ---------- */
 var tb=document.getElementById('theme');
