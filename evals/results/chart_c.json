@@ -1,0 +1,14 @@
+{
+  "runs": 2000,
+  "false_wins": {
+    "daily": 226,
+    "end": 50,
+    "rules": 42
+  },
+  "false_win_percent": {
+    "daily": 11.3,
+    "end": 2.5,
+    "rules": 2.1
+  },
+  "median_first_significant_day_among_daily_wins": 3.0
+}

@@ -1,0 +1,160 @@
+{
+  "verdicts": {
+    "no_effect": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "INCONCLUSIVE": 1798,
+        "DON'T SHIP": 160,
+        "SHIP": 42
+      },
+      "faults": {}
+    },
+    "real_gain": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "SHIP": 1771,
+        "DON'T SHIP": 95,
+        "INCONCLUSIVE": 132,
+        "INVALID": 2
+      },
+      "faults": {
+        "uneven_split": 2
+      }
+    },
+    "real_gain_guardrails_not_planned_for": {
+      "runs": 2000,
+      "users_per_group_planned": 3841,
+      "verdicts": {
+        "SHIP": 1332,
+        "INCONCLUSIVE": 570,
+        "DON'T SHIP": 98
+      },
+      "faults": {}
+    },
+    "refunds_worse_by_exactly_the_limit": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "DON'T SHIP": 1831,
+        "INCONCLUSIVE": 92,
+        "SHIP": 32,
+        "STOP": 44,
+        "INVALID": 1
+      },
+      "faults": {
+        "uneven_split": 1
+      }
+    },
+    "refunds_worse_by_1.5_points": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "DON'T SHIP": 1655,
+        "STOP": 342,
+        "INVALID": 1,
+        "INCONCLUSIVE": 2
+      },
+      "faults": {
+        "uneven_split": 1
+      }
+    },
+    "refunds_worse_by_5_points": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "STOP": 1999,
+        "INVALID": 1
+      },
+      "faults": {
+        "uneven_split": 1
+      }
+    },
+    "split_52_48": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "INVALID": 1590,
+        "INCONCLUSIVE": 193,
+        "TOO EARLY": 192,
+        "DON'T SHIP": 19,
+        "SHIP": 6
+      },
+      "faults": {
+        "uneven_split": 1590
+      }
+    },
+    "users_in_both_2_percent": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "INVALID": 2000
+      },
+      "faults": {
+        "users_in_both_groups": 1997,
+        "users_in_both_groups+uneven_split": 3
+      }
+    },
+    "missing_day": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "INVALID": 2000
+      },
+      "faults": {
+        "missing_day": 1997,
+        "uneven_split+missing_day": 3
+      }
+    },
+    "stale_data": {
+      "runs": 2000,
+      "users_per_group_planned": 5862,
+      "verdicts": {
+        "INVALID": 2000
+      },
+      "faults": {
+        "stale_data": 1999,
+        "uneven_split+stale_data": 1
+      }
+    }
+  },
+  "split_detection": [
+    {
+      "total_users": 2000,
+      "smallest_share_caught_95pct": 0.558,
+      "caught_51_49": 0.004,
+      "caught_52_48": 0.0459,
+      "caught_53_47": 0.2142,
+      "caught_55_45": 0.8452,
+      "false_alarm_healthy": 0.000551
+    },
+    {
+      "total_users": 5000,
+      "smallest_share_caught_95pct": 0.537,
+      "caught_51_49": 0.0187,
+      "caught_52_48": 0.25185,
+      "caught_53_47": 0.7777,
+      "caught_55_45": 0.9999,
+      "false_alarm_healthy": 0.000478
+    },
+    {
+      "total_users": 11724,
+      "smallest_share_caught_95pct": 0.524,
+      "caught_51_49": 0.0963,
+      "caught_52_48": 0.8011,
+      "caught_53_47": 0.999,
+      "caught_55_45": 1.0,
+      "false_alarm_healthy": 0.000491
+    },
+    {
+      "total_users": 50000,
+      "smallest_share_caught_95pct": 0.512,
+      "caught_51_49": 0.83865,
+      "caught_52_48": 1.0,
+      "caught_53_47": 1.0,
+      "caught_55_45": 1.0,
+      "false_alarm_healthy": 0.000473
+    }
+  ]
+}

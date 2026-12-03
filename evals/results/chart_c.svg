@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+<title id="t">False win rate on tests with no real effect</title>
+<desc id="d">Check daily, ship at the
+first significant result: 226 of 2000 (11.3%); One check at the
+planned end: 50 of 2000 (2.5%); ProExp-MCP rules: 42 of 2000 (2.1%). Simulated data.</desc>
+<rect width="760" height="430" fill="#ffffff"/>
+<text x="70" y="34" font-size="18" font-weight="600" fill="#1f2937">How often a test with no real effect gets a false win</text>
+<text x="70" y="56" font-size="13" fill="#4b5563">2,000 simulated tests, 5,862 users per group, simulated data</text>
+<line x1="70" x2="730" y1="346.0" y2="346.0" stroke="#e5e7eb" stroke-width="1"/><text x="60" y="350.0" font-size="12" text-anchor="end" fill="#4b5563">0%</text>
+<line x1="70" x2="730" y1="282.5" y2="282.5" stroke="#e5e7eb" stroke-width="1"/><text x="60" y="286.5" font-size="12" text-anchor="end" fill="#4b5563">5%</text>
+<line x1="70" x2="730" y1="219.0" y2="219.0" stroke="#e5e7eb" stroke-width="1"/><text x="60" y="223.0" font-size="12" text-anchor="end" fill="#4b5563">10%</text>
+<line x1="70" x2="730" y1="155.5" y2="155.5" stroke="#e5e7eb" stroke-width="1"/><text x="60" y="159.5" font-size="12" text-anchor="end" fill="#4b5563">15%</text>
+<line x1="70" x2="730" y1="92.0" y2="92.0" stroke="#e5e7eb" stroke-width="1"/><text x="60" y="96.0" font-size="12" text-anchor="end" fill="#4b5563">20%</text>
+<path d="M110,346.0 V206.5 Q110,202.5 114,202.5 H226 Q230,202.5 230,206.5 V346.0 Z" fill="#8b9bb0"/><text x="170.0" y="180.5" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">11.3%</text><text x="170.0" y="195.5" font-size="12" text-anchor="middle" fill="#4b5563">226 of 2,000</text>
+<text x="170.0" y="368.0" font-size="13" text-anchor="middle" fill="#1f2937">Check daily, ship at the</text>
+<text x="170.0" y="384.0" font-size="13" text-anchor="middle" fill="#1f2937">first significant result</text>
+<path d="M300,346.0 V318.2 Q300,314.2 304,314.2 H416 Q420,314.2 420,318.2 V346.0 Z" fill="#8b9bb0"/><text x="360.0" y="292.2" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">2.5%</text><text x="360.0" y="307.2" font-size="12" text-anchor="middle" fill="#4b5563">50 of 2,000</text>
+<text x="360.0" y="368.0" font-size="13" text-anchor="middle" fill="#1f2937">One check at the</text>
+<text x="360.0" y="384.0" font-size="13" text-anchor="middle" fill="#1f2937">planned end</text>
+<path d="M490,346.0 V323.3 Q490,319.3 494,319.3 H606 Q610,319.3 610,323.3 V346.0 Z" fill="#2563c9"/><text x="550.0" y="297.3" font-size="16" font-weight="600" text-anchor="middle" fill="#1f2937">2.1%</text><text x="550.0" y="312.3" font-size="12" text-anchor="middle" fill="#4b5563">42 of 2,000</text>
+<text x="550.0" y="368.0" font-size="13" text-anchor="middle" fill="#1f2937">ProExp-MCP rules</text>
+<line x1="70" x2="730" y1="346.0" y2="346.0" stroke="#9ca3af"/>
+</svg>

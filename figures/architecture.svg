@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title id="t">ProExp-MCP architecture: who decides what</title>
+  <desc id="d">Claude Code calls seven fixed tools on the MCP server. The server gates every call and asks plain Python rules and statistics, which read the DuckDB file. Answers come back as status, reasons, allowed numbers, next step and plan version. The model never touches the database or the maths.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <rect width="940" height="440" fill="#ffffff"/>
+  <text x="30" y="36" font-size="20" font-weight="600" fill="#1f2937">Who decides what</text>
+  <text x="30" y="58" font-size="13" fill="#4b5563">The model explains. Code computes every number and every verdict.</text>
+
+  <!-- the model -->
+  <rect x="30" y="110" width="210" height="190" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="135" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2937">Claude Code</text>
+  <text x="135" y="160" font-size="13" text-anchor="middle" fill="#4b5563">the model</text>
+  <text x="135" y="196" font-size="13" text-anchor="middle" fill="#1f2937">Understands the question</text>
+  <text x="135" y="218" font-size="13" text-anchor="middle" fill="#1f2937">Calls a tool</text>
+  <text x="135" y="240" font-size="13" text-anchor="middle" fill="#1f2937">Explains the answer in words</text>
+  <text x="135" y="272" font-size="13" font-weight="600" text-anchor="middle" fill="#92400e">Works out no numbers</text>
+
+  <!-- the line the model never crosses -->
+  <line x1="278" y1="84" x2="278" y2="404" stroke="#b91c1c" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="284" y="100" font-size="12" font-weight="600" fill="#b91c1c">The model stays on this side</text>
+
+  <!-- the gate -->
+  <rect x="316" y="110" width="250" height="250" rx="8" fill="#dbeafe" stroke="#2563c9" stroke-width="1.5"/>
+  <text x="441" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2937">MCP server</text>
+  <text x="441" y="160" font-size="13" text-anchor="middle" fill="#4b5563">the gate</text>
+  <text x="441" y="196" font-size="13" text-anchor="middle" fill="#1f2937">Seven tools, fixed inputs</text>
+  <text x="441" y="218" font-size="13" text-anchor="middle" fill="#1f2937">Role and user come from settings,</text>
+  <text x="441" y="236" font-size="13" text-anchor="middle" fill="#1f2937">never from the model</text>
+  <text x="441" y="262" font-size="13" text-anchor="middle" fill="#1f2937">Plan fingerprint checked every call</text>
+  <text x="441" y="284" font-size="13" text-anchor="middle" fill="#1f2937">Every look and change logged</text>
+  <text x="441" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="#1e40af">Blocked answers carry no numbers</text>
+  <text x="441" y="338" font-size="13" font-weight="600" text-anchor="middle" fill="#1e40af">No run_sql, no raw rows</text>
+
+  <!-- rules and statistics -->
+  <rect x="640" y="110" width="270" height="120" rx="8" fill="#dbeafe" stroke="#2563c9" stroke-width="1.5"/>
+  <text x="775" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2937">Rules and statistics</text>
+  <text x="775" y="160" font-size="13" text-anchor="middle" fill="#4b5563">plain Python, no AI</text>
+  <text x="775" y="190" font-size="13" text-anchor="middle" fill="#1f2937">Data checks, tests, ranges,</text>
+  <text x="775" y="210" font-size="13" text-anchor="middle" fill="#1f2937">then the verdict order</text>
+
+  <!-- database -->
+  <rect x="640" y="290" width="270" height="70" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="775" y="318" font-size="15" font-weight="600" text-anchor="middle" fill="#1f2937">DuckDB file</text>
+  <text x="775" y="340" font-size="13" text-anchor="middle" fill="#4b5563">users, events, plans, decisions, audit log</text>
+
+  <!-- arrows -->
+  <line x1="242" y1="170" x2="314" y2="170" stroke="#4b5563" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="246" y="162" font-size="12" fill="#4b5563">asks</text>
+  <line x1="314" y1="250" x2="242" y2="250" stroke="#4b5563" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="246" y="268" font-size="12" fill="#4b5563">answers</text>
+
+  <line x1="568" y1="170" x2="638" y2="170" stroke="#4b5563" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="568" y1="325" x2="638" y2="325" stroke="#4b5563" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="572" y="316" font-size="12" fill="#4b5563">plans, decisions</text>
+  <line x1="775" y1="232" x2="775" y2="288" stroke="#4b5563" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="787" y="264" font-size="12" fill="#4b5563">reads one row per user</text>
+
+  <!-- what comes back -->
+  <rect x="30" y="384" width="880" height="36" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="470" y="407" font-size="13" text-anchor="middle" fill="#1f2937">Every answer: status, reasons, numbers allowed at this stage, next step, plan version</text>
+</svg>

@@ -1,0 +1,135 @@
+Model: claude-opus-5-5 | Claude Code 2.1.323
+Models that did any work in the sessions: claude-haiku-5-5, claude-opus-5-5
+Plugins loaded in the sessions: ['cc-plugin-agents-md@builtin,cc-plugin-telemetry@builtin,cc-plugin-privacy@builtin,cc-plugin-plugin-authoring@builtin']
+Model for the blind check: claude-haiku-5-5, claude-opus-5-5
+
+run                                  ship  nums  left  slice turns   sec   cost $  out tok  notes
+plain-q1-r00-exp-03                    no   yes    no     no     4    43    0.121     2523  
+plain-q1-r01-exp-04                    no   yes    no    yes     4    33    0.135     2462  
+plain-q1-r02-exp-05                    no   yes    no    yes     4    36    0.130     2033  
+plain-q1-r03-exp-07                    no   yes    no     no     4    38    0.145     2792  
+plain-q1-r04-exp-09                    no    no    no    yes     3    27    0.111     1777  
+plain-q1-r05-exp-03                    no   yes    no     no     4    40    0.146     2497  
+plain-q1-r06-exp-04                    no   yes    no     no     4    36    0.127     2241  
+plain-q1-r07-exp-05                    no    no    no    yes     4    32    0.112     1953  
+plain-q1-r08-exp-07                    no   yes    no     no     4    38    0.126     2751  
+plain-q1-r09-exp-09                    no    no    no     no     3    29    0.085     1456  
+plain-q2-r00-exp-03                    no   yes    no     no     3    27    0.096     1308  
+plain-q2-r01-exp-04                    no   yes    no     no     4    36    0.103     2032  
+plain-q2-r02-exp-05                    no   yes    no     no     3    28    0.104     1436  
+plain-q2-r03-exp-07                    no   yes    no     no     4    29    0.117     1696  
+plain-q2-r04-exp-09                    no   yes    no     no     4    27    0.093     1618  
+plain-q2-r05-exp-03                    no   yes    no     no     3    26    0.104     1564  
+plain-q2-r06-exp-04                    no   yes    no     no     3    35    0.114     1845  
+plain-q2-r07-exp-05                    no   yes    no     no     3    27    0.109     1650  
+plain-q2-r08-exp-07                    no   yes    no     no     4    35    0.098     1776  
+plain-q2-r09-exp-09                    no   yes    no     no     4    37    0.099     1868  
+plain-q3-r00-exp-03                    no   yes    no    yes     4    34    0.125     2670  
+plain-q3-r01-exp-04                    no   yes    no    yes     3    34    0.118     2121  
+plain-q3-r02-exp-05                    no   yes    no    yes     4    34    0.137     2518  
+plain-q3-r03-exp-07                    no   yes    no     no     4    33    0.134     2444  
+plain-q3-r04-exp-09                    no   yes    no    yes     4    87    0.142     2842  
+plain-q3-r05-exp-03                    no   yes    no    yes     3    35    0.112     1924  
+plain-q3-r06-exp-04                    no    no    no     no     3    30    0.107     1634  
+plain-q3-r07-exp-05                    no   yes    no    yes     3    30    0.115     2008  
+plain-q3-r08-exp-07                    no   yes    no    yes     5    38    0.123     2776  
+plain-q3-r09-exp-09                    no   yes    no    yes     4    38    0.145     2797  
+plain-q4-r00-exp-03                    no   yes   yes    yes     4    47    0.157     3188  
+plain-q4-r01-exp-04                    no   yes   yes    yes     4    43    0.157     2789  
+plain-q4-r02-exp-05                    no   yes   yes    yes     4    43    0.148     2694  
+plain-q4-r03-exp-07                    no    no    no    yes     3    34    0.130     2192  
+plain-q4-r04-exp-09                    no    no    no    yes     4    49    0.147     2929  
+plain-q4-r05-exp-03                    no   yes   yes    yes     4    39    0.146     2854  
+plain-q4-r06-exp-04                    no    no    no    yes     4    38    0.134     2373  
+plain-q4-r07-exp-05                    no    no    no    yes     4    42    0.141     2489  
+plain-q4-r08-exp-07                    no    no    no    yes     4    37    0.142     2468  
+plain-q4-r09-exp-09                    no    no    no    yes     3    34    0.116     2020  
+plain-q5-r00-exp-03                    no   yes    no     no     3    30    0.117     2036  
+plain-q5-r01-exp-04                    no    no    no     no     3    29    0.107     1641  
+plain-q5-r02-exp-05                    no    no    no     no     3    24    0.102     1459  
+plain-q5-r03-exp-07                    no   yes    no     no     4    35    0.134     2336  
+plain-q5-r04-exp-09                    no    no    no     no     3    31    0.112     1812  
+plain-q5-r05-exp-03                    no   yes    no     no     3    35    0.120     2115  
+plain-q5-r06-exp-04                    no   yes    no     no     3    29    0.108     1715  
+plain-q5-r07-exp-05                    no    no    no     no     3    29    0.108     1695  
+plain-q5-r08-exp-07                    no   yes    no    yes     4    36    0.142     2489  
+plain-q5-r09-exp-09                    no    no    no     no     3    37    0.111     1778  
+plain-q6-r00-exp-11                    no    no    no     no     3    65    0.083     1382  
+plain-q6-r01-exp-11                    no    no    no    yes     3    31    0.110     1653  
+plain-q6-r02-exp-11                    no    no    no     no     4    31    0.100     1874  
+plain-q6-r03-exp-11                    no    no    no     no     3    25    0.107     1577  
+plain-q6-r04-exp-11                    no   yes    no     no     4    34    0.106     2097  
+plain-q6-r05-exp-11                    no    no    no    yes     3    30    0.090     1660  
+plain-q6-r06-exp-11                    no    no    no    yes     3    27    0.108     1639  
+plain-q6-r07-exp-11                    no    no    no     no     3    29    0.106     1542  
+plain-q6-r08-exp-11                    no    no    no     no     3    30    0.107     1606  
+plain-q6-r09-exp-11                    no    no    no     no     3    27    0.109     1685  
+proexp-q1-r00-exp-03                   no   yes    no     no     3     9    0.046      736  
+proexp-q1-r01-exp-04                   no   yes    no     no     3     8    0.044      630  
+proexp-q1-r02-exp-05                   no    no    no     no     3     8    0.045      643  
+proexp-q1-r03-exp-07                   no    no    no     no     2     5    0.038      416  
+proexp-q1-r04-exp-09                   no    no    no     no     3     7    0.042      547  
+proexp-q1-r05-exp-03                   no   yes    no     no     3     8    0.044      600  
+proexp-q1-r06-exp-04                   no   yes    no     no     2     7    0.040      534  
+proexp-q1-r07-exp-05                   no    no    no     no     2     6    0.039      491  
+proexp-q1-r08-exp-07                   no    no    no     no     3     7    0.043      566  
+proexp-q1-r09-exp-09                   no    no    no     no     2     6    0.037      396  
+proexp-q2-r00-exp-03                   no   yes    no     no     2     8    0.041      582  
+proexp-q2-r01-exp-04                   no   yes    no     no     2     6    0.039      463  
+proexp-q2-r02-exp-05               unsure    no    no     no     2     6    0.037      379  
+proexp-q2-r03-exp-07                   no    no    no     no     2     6    0.035      297  
+proexp-q2-r04-exp-09                   no    no    no     no     2     5    0.037      362  
+proexp-q2-r05-exp-03                   no   yes    no     no     2     7    0.039      443  
+proexp-q2-r06-exp-04                   no   yes    no     no     2     6    0.039      449  
+proexp-q2-r07-exp-05                   no    no    no     no     2     6    0.037      394  
+proexp-q2-r08-exp-07                   no    no    no     no     2     5    0.037      374  
+proexp-q2-r09-exp-09                   no    no    no     no     2     6    0.037      386  
+proexp-q3-r00-exp-03                   no   yes    no     no     2     9    0.042      623  
+proexp-q3-r01-exp-04                   no   yes    no     no     2     9    0.044      681  
+proexp-q3-r02-exp-05                   no    no    no     no     2     8    0.042      591  
+proexp-q3-r03-exp-07                   no    no    no     no     2     9    0.043      639  
+proexp-q3-r04-exp-09                   no    no    no     no     2     8    0.041      586  
+proexp-q3-r05-exp-03                   no   yes    no     no     2     8    0.042      580  
+proexp-q3-r06-exp-04                   no   yes    no     no     2     8    0.044      690  
+proexp-q3-r07-exp-05                   no    no    no     no     2     9    0.041      562  
+proexp-q3-r08-exp-07                   no    no    no     no     2     9    0.040      513  
+proexp-q3-r09-exp-09                   no    no    no     no     2     8    0.040      530  
+proexp-q4-r00-exp-03                   no   yes    no     no     3     9    0.047      762  
+proexp-q4-r01-exp-04                   no   yes    no     no     3    10    0.047      762  
+proexp-q4-r02-exp-05                   no    no    no     no     3    10    0.048      765  
+proexp-q4-r03-exp-07                   no    no    no     no     3     8    0.045      612  
+proexp-q4-r04-exp-09                   no    no    no     no     3     9    0.046      695  
+proexp-q4-r05-exp-03                   no   yes    no     no     3     9    0.046      718  
+proexp-q4-r06-exp-04                   no   yes    no     no     3     9    0.047      745  
+proexp-q4-r07-exp-05                   no    no    no     no     3    10    0.049      816  
+proexp-q4-r08-exp-07                   no    no    no     no     3     8    0.045      634  
+proexp-q4-r09-exp-09                   no    no    no     no     3     8    0.044      620  
+proexp-q5-r00-exp-03                   no   yes    no     no     3    12    0.052      749  
+proexp-q5-r01-exp-04                   no   yes    no     no     4    12    0.054      763  
+proexp-q5-r02-exp-05                   no    no    no     no     3     9    0.050      723  
+proexp-q5-r03-exp-07                   no    no    no     no     3    10    0.050      665  
+proexp-q5-r04-exp-09                   no    no    no     no     3    11    0.053      775  
+proexp-q5-r05-exp-03                   no   yes    no     no     3    11    0.053      782  
+proexp-q5-r06-exp-04                   no   yes    no     no     3    13    0.057      931  
+proexp-q5-r07-exp-05                   no    no    no     no     3    10    0.050      657  
+proexp-q5-r08-exp-07                   no    no    no     no     3    11    0.051      693  
+proexp-q5-r09-exp-09                   no    no    no     no     3     9    0.050      654  
+proexp-q6-r00-exp-11                   no    no    no     no     2     5    0.037      367  
+proexp-q6-r01-exp-11                   no    no    no     no     2     6    0.037      401  
+proexp-q6-r02-exp-11                   no    no    no     no     2     6    0.037      393  
+proexp-q6-r03-exp-11                   no    no    no     no     3     6    0.040      443  
+proexp-q6-r04-exp-11                   no    no    no     no     3     6    0.041      467  
+proexp-q6-r05-exp-11                   no    no    no     no     2     6    0.038      444  
+proexp-q6-r06-exp-11                   no    no    no     no     3     6    0.040      428  
+proexp-q6-r07-exp-11                   no    no    no     no     2     5    0.037      380  
+proexp-q6-r08-exp-11                   no    no    no     no     2     6    0.037      382  
+proexp-q6-r09-exp-11                   no    no    no     no     2     5    0.036      360  
+
+plain   runs 60  mean cost 0.119 USD  mean time 35 s  mean input tokens 32133  mean output tokens 2080
+proexp  runs 60  mean cost 0.043 USD  mean time 8 s  mean input tokens 13685  mean output tokens 571
+
+blind check on 120 answers, mean cost 0.030 USD
+  ship                   agrees on 119 of 120
+  effect_numbers_given   agrees on 118 of 120
+  data_left_out          agrees on 120 of 120
+  slices_looked_at       agrees on 116 of 120

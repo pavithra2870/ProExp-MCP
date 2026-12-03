@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title id="t">ProExp-MCP pipeline: from data to an answer</title>
+  <desc id="d">Shop events go into a DuckDB file. SQL makes one row per user. Data checks, statistics and the verdict rules run in plain Python. The MCP server adds roles, gates and the audit log. Claude Code explains the answer in words.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <rect width="1080" height="300" fill="#ffffff"/>
+  <text x="30" y="36" font-size="20" font-weight="600" fill="#1f2937">From data to an answer</text>
+
+  <!-- 1 -->
+  <rect x="30" y="70" width="112" height="90" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="86" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">Shop events</text>
+  <text x="86" y="124" font-size="12" text-anchor="middle" fill="#4b5563">exposures,</text>
+  <text x="86" y="141" font-size="12" text-anchor="middle" fill="#4b5563">events</text>
+  <!-- 2 -->
+  <rect x="158" y="70" width="112" height="90" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="214" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">DuckDB file</text>
+  <text x="214" y="124" font-size="12" text-anchor="middle" fill="#4b5563">one local</text>
+  <text x="214" y="141" font-size="12" text-anchor="middle" fill="#4b5563">database</text>
+  <!-- 3 -->
+  <rect x="286" y="70" width="112" height="90" rx="8" fill="#dbeafe" stroke="#2563c9" stroke-width="1.5"/>
+  <text x="342" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">One row</text>
+  <text x="342" y="122" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">per user</text>
+  <text x="342" y="143" font-size="12" text-anchor="middle" fill="#4b5563">SQL</text>
+  <!-- 4 -->
+  <rect x="414" y="70" width="112" height="90" rx="8" fill="#dbeafe" stroke="#2563c9" stroke-width="1.5"/>
+  <text x="470" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">Data checks</text>
+  <text x="470" y="124" font-size="12" text-anchor="middle" fill="#4b5563">split, overlap,</text>
+  <text x="470" y="141" font-size="12" text-anchor="middle" fill="#4b5563">gaps, fresh</text>
+  <!-- 5 -->
+  <rect x="542" y="70" width="112" height="90" rx="8" fill="#dbeafe" stroke="#2563c9" stroke-width="1.5"/>
+  <text x="598" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">Statistics</text>
+  <text x="598" y="124" font-size="12" text-anchor="middle" fill="#4b5563">ranges for each</text>
+  <text x="598" y="141" font-size="12" text-anchor="middle" fill="#4b5563">metric</text>
+  <!-- 6 -->
+  <rect x="670" y="70" width="112" height="90" rx="8" fill="#dbeafe" stroke="#2563c9" stroke-width="1.5"/>
+  <text x="726" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">Verdict rules</text>
+  <text x="726" y="124" font-size="12" text-anchor="middle" fill="#4b5563">checked in a</text>
+  <text x="726" y="141" font-size="12" text-anchor="middle" fill="#4b5563">fixed order</text>
+  <!-- 7 -->
+  <rect x="798" y="70" width="112" height="90" rx="8" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
+  <text x="854" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">MCP server</text>
+  <text x="854" y="124" font-size="12" text-anchor="middle" fill="#4b5563">roles, gates,</text>
+  <text x="854" y="141" font-size="12" text-anchor="middle" fill="#4b5563">audit log</text>
+  <!-- 8 -->
+  <rect x="926" y="70" width="112" height="90" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="982" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2937">Claude Code</text>
+  <text x="982" y="124" font-size="12" text-anchor="middle" fill="#4b5563">explains in</text>
+  <text x="982" y="141" font-size="12" text-anchor="middle" fill="#4b5563">words</text>
+
+  <!-- arrows -->
+  <g stroke="#4b5563" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="143" y1="115" x2="156" y2="115"/>
+    <line x1="271" y1="115" x2="284" y2="115"/>
+    <line x1="399" y1="115" x2="412" y2="115"/>
+    <line x1="527" y1="115" x2="540" y2="115"/>
+    <line x1="655" y1="115" x2="668" y2="115"/>
+    <line x1="783" y1="115" x2="796" y2="115"/>
+    <line x1="911" y1="115" x2="924" y2="115"/>
+  </g>
+
+  <!-- brackets -->
+  <path d="M414,178 V188 H782 V178" fill="none" stroke="#2563c9" stroke-width="1.5"/>
+  <text x="598" y="210" font-size="13" font-weight="600" text-anchor="middle" fill="#1e40af">Plain Python, no AI: every number and verdict comes from here</text>
+  <path d="M926,178 V188 H1038 V178" fill="none" stroke="#d97706" stroke-width="1.5"/>
+  <text x="982" y="210" font-size="13" font-weight="600" text-anchor="middle" fill="#92400e">The model</text>
+
+  <text x="30" y="262" font-size="13" fill="#4b5563">Blocked answers (invalid data, too early) stop at the verdict rules and carry no numbers. No tool returns raw rows.</text>
+</svg>
